@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Special Gift</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="hero">
+        <h1>A Gift for You ❤️</h1>
+        <p>Tap the envelope to open it.</p>
+      </header>
+
+      <section class="stage">
+        <button id="envelopeBtn" class="envelope" type="button">
+          <div class="env-shadow"></div>
+          <div class="env-back"></div>
+          <div class="env-flap"></div>
+          <div class="env-front"></div>
+          <div class="env-seal">★</div>
+
+          <div class="letter">
+            <div class="letter-top"></div>
+            <div class="letter-body">
+              <p class="letter-title">Your Gift</p>
+            </div>
+          </div>
+        </button>
+
+        <canvas id="confetti" class="confetti"></canvas>
+      </section>
+    </main>
+
+    <!-- FULLSCREEN COUPON -->
+    <div id="couponModal" class="modal hidden">
+      <div class="modal-card">
+        <img src="coupon.jpg" alt="Gift Coupon" />
+        <button id="closeBtn" class="close">Close</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
